@@ -1,5 +1,6 @@
 import re,base64,os,sys,hashlib
 src,out=sys.argv[1],sys.argv[2]
+HERE=os.path.dirname(os.path.abspath(__file__))
 s=open(src).read()
 os.chdir(out)
 for d in ('img/sholat','img/x','fonts'): os.makedirs(d,exist_ok=True)
@@ -38,5 +39,8 @@ r('function set(g){ d.setAttribute("data-g",g);',
   'function set(g){ try{ if(window.goatcounter&&goatcounter.count) goatcounter.count({path:"pilih-"+g,title:"Pilih "+g,event:true}); }catch(e){}\n  d.setAttribute("data-g",g);')
 r('</head>','<link rel="stylesheet" href="hp.css">\n</head>')
 r('</body>','<script data-goatcounter="https://putikera.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>\n</body>')
+import importlib.util as u
+sp=u.spec_from_file_location('tambahan',os.path.join(HERE,'tambahan.py'));t=u.module_from_spec(sp);sp.loader.exec_module(t)
+s=t.apply(s)
 open('index.html','w').write(s)
 print('ok', len(s))

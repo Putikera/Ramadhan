@@ -1,0 +1,17 @@
+/* Tambahan khusus versi GitHub: halaman pembuka + doa Sayyidul Istighfar */
+/* isi pembuka tetap di tengah, tapi bisa di-scroll kalau layarnya pendek */
+#gate{justify-content:flex-start}
+#gate>:first-child{margin-top:auto}
+#gate>:last-child{margin-bottom:auto}
+.istg{width:100%;max-width:460px;margin:26px auto 0;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px 18px 16px;box-shadow:0 6px 24px rgba(0,0,0,.06)}
+.istg-t{margin:0;color:var(--pri);font-weight:700;font-size:1.05rem}
+.istg-k{margin:2px 0 0;color:var(--mute);font-size:.85rem}
+.istg-ar{font-family:"AmiriQ","Amiri","Noto Naskh Arabic","Traditional Arabic",serif;direction:rtl;font-size:1.4rem;line-height:2;color:var(--ink);margin:12px 0 10px}
+.istg-ar span{display:block}
+.istg-id{margin:0;color:var(--mute);font-size:.9rem;line-height:1.7;font-style:italic}
+.istg-f{margin:12px 0 0;padding-top:10px;border-top:1px solid var(--line);color:var(--mute);font-size:.82rem;line-height:1.6}
+@media (max-width:600px){
+ .istg{margin-top:22px;padding:16px 14px 14px;border-radius:20px}
+ .istg-ar{font-size:1.25rem;line-height:1.95}
+ .istg-id{font-size:.87rem}
+}
