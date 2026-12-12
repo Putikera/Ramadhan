@@ -1,0 +1,50 @@
+/* Penyesuaian khusus layar HP: huruf sedikit lebih kecil, jarak lebih hemat,
+   supaya nyaman dibaca. Laptop/tablet tidak terpengaruh. */
+@media (max-width:600px){
+ body{font-size:15px;line-height:1.6}
+ .wrap{padding:0 10px}
+ header{padding:26px 0 12px}
+ .logo{width:118px;border-radius:26px;padding:8px}
+ h1{font-size:1.5rem}
+ h2{font-size:1.2rem}
+ h2::after{margin-top:8px}
+ .sub,header .sub,section>.sub{font-size:.9rem}
+ .note{font-size:.87rem}
+ nav{gap:6px;margin:14px 0}
+ nav a{font-size:.82rem;padding:5px 11px}
+ .cd{gap:8px;margin:12px 0 2px}
+ .cd div{min-width:66px;padding:7px 10px;font-size:.85rem}
+ .cd b{font-size:1.35rem}
+ section{padding:20px 14px;margin:14px 0;border-radius:20px}
+ .grid{gap:10px}
+ .item{padding:13px;border-radius:16px}
+ .item h3{font-size:.95rem}
+ .item p{font-size:.85rem}
+ .btn{font-size:.84rem;padding:6px 13px}
+ details{padding:8px 12px}
+ summary{font-size:.95rem}
+ .sbt-i{font-size:.92rem;padding:5px 0}
+ .rek{font-size:.92rem;padding:12px}
+ /* kartu ayat & kisah: ruang tulisan lebih lebar */
+ .fc{gap:4px;margin:12px 0 8px}
+ .fcb{width:30px;height:30px;font-size:1.2rem}
+ .fcard{padding:18px 12px;border-radius:18px;min-height:220px}
+ .fcard h3{font-size:1.05rem;margin:4px 0 8px}
+ .fcard p{font-size:.92rem}
+ .fca{font-size:1.3rem;line-height:1.95}
+ .fcid{font-size:.85rem!important}
+ .ksk{font-size:.9rem!important;line-height:1.65!important}
+ .ksp{font-size:.88rem!important}
+ .fcbar{margin:4px 30px 10px}
+ /* kuis */
+ .qz-hero{max-width:260px}
+ .qz-ar{font-size:1.3rem;line-height:1.95}
+ .qz-q{padding:38px 12px 18px}
+ .qz-o{padding:8px 12px;border-radius:16px}
+ .qz-fb{font-size:.88rem;padding:12px 13px}
+ .qz-end h3{font-size:1.6rem}
+ /* layar pembuka */
+ #gate .sub{font-size:.92rem}
+ .pick{padding:12px 28px;font-size:1rem}
+ footer{font-size:.87rem}
+}
